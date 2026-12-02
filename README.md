@@ -1,6 +1,6 @@
 # Naiwa Party (奶蛙派对) — an AI-built 3D online party game
 
-▶ **Trailer (70 s):** `<paste your YouTube / Bilibili link here>`
+▶ **Trailer (70 s):** https://hcnat9oytak8.feishu.cn/file/LUJsbWPeOokD0Wx1BncczWeXnGg?from=from_copylink 
 
 A Crab-Game-style online party game themed on Chinese internet meme characters, led by
 **奶蛙 (Naiwa, "milk frog")** — a frog whose laugh is contagious.
@@ -101,7 +101,7 @@ The code is released under the MIT licence ([LICENSE](LICENSE)); this does **not
 
 # 奶蛙派对：用 AI 做的 3D 联机派对游戏（中文简介）
 
-▶ **宣传片（70 秒）**：`<在这里贴上你的视频链接>`
+▶ **宣传片（70 秒）**：https://hcnat9oytak8.feishu.cn/file/LUJsbWPeOokD0Wx1BncczWeXnGg?from=from_copylink 
 
 一款 Crab Game 式的回合制联机派对游戏，以中文互联网梗形象为主题，主角是笑声会传染的**奶蛙**。
 开发者没有编程背景，用 Codex 和 Claude Code 在约 7 周（2026 年 10–11 月）里完成。
