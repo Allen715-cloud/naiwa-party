@@ -1,0 +1,1212 @@
+[
+  {
+    "module": "floor_tile",
+    "name": "floor_tile_m15_m19p5",
+    "position": [
+      -15,
+      0,
+      19.5
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "ceiling_tile",
+    "name": "ceiling_tile_m15_m19p5",
+    "position": [
+      -15,
+      0,
+      19.5
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "floor_tile",
+    "name": "floor_tile_m15_m6p5",
+    "position": [
+      -15,
+      0,
+      6.5
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "ceiling_tile",
+    "name": "ceiling_tile_m15_m6p5",
+    "position": [
+      -15,
+      0,
+      6.5
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "floor_tile",
+    "name": "floor_tile_m15_6p5",
+    "position": [
+      -15,
+      0,
+      -6.5
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "ceiling_tile",
+    "name": "ceiling_tile_m15_6p5",
+    "position": [
+      -15,
+      0,
+      -6.5
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "floor_tile",
+    "name": "floor_tile_m15_19p5",
+    "position": [
+      -15,
+      0,
+      -19.5
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "ceiling_tile",
+    "name": "ceiling_tile_m15_19p5",
+    "position": [
+      -15,
+      0,
+      -19.5
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "floor_tile",
+    "name": "floor_tile_m5_m19p5",
+    "position": [
+      -5,
+      0,
+      19.5
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "ceiling_tile",
+    "name": "ceiling_tile_m5_m19p5",
+    "position": [
+      -5,
+      0,
+      19.5
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "floor_tile",
+    "name": "floor_tile_m5_m6p5",
+    "position": [
+      -5,
+      0,
+      6.5
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "ceiling_tile",
+    "name": "ceiling_tile_m5_m6p5",
+    "position": [
+      -5,
+      0,
+      6.5
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "floor_tile",
+    "name": "floor_tile_m5_6p5",
+    "position": [
+      -5,
+      0,
+      -6.5
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "ceiling_tile",
+    "name": "ceiling_tile_m5_6p5",
+    "position": [
+      -5,
+      0,
+      -6.5
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "floor_tile",
+    "name": "floor_tile_m5_19p5",
+    "position": [
+      -5,
+      0,
+      -19.5
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "ceiling_tile",
+    "name": "ceiling_tile_m5_19p5",
+    "position": [
+      -5,
+      0,
+      -19.5
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "floor_tile",
+    "name": "floor_tile_5_m19p5",
+    "position": [
+      5,
+      0,
+      19.5
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "ceiling_tile",
+    "name": "ceiling_tile_5_m19p5",
+    "position": [
+      5,
+      0,
+      19.5
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "floor_tile",
+    "name": "floor_tile_5_m6p5",
+    "position": [
+      5,
+      0,
+      6.5
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "ceiling_tile",
+    "name": "ceiling_tile_5_m6p5",
+    "position": [
+      5,
+      0,
+      6.5
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "floor_tile",
+    "name": "floor_tile_5_6p5",
+    "position": [
+      5,
+      0,
+      -6.5
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "ceiling_tile",
+    "name": "ceiling_tile_5_6p5",
+    "position": [
+      5,
+      0,
+      -6.5
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "floor_tile",
+    "name": "floor_tile_5_19p5",
+    "position": [
+      5,
+      0,
+      -19.5
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "ceiling_tile",
+    "name": "ceiling_tile_5_19p5",
+    "position": [
+      5,
+      0,
+      -19.5
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "floor_tile",
+    "name": "floor_tile_15_m19p5",
+    "position": [
+      15,
+      0,
+      19.5
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "ceiling_tile",
+    "name": "ceiling_tile_15_m19p5",
+    "position": [
+      15,
+      0,
+      19.5
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "floor_tile",
+    "name": "floor_tile_15_m6p5",
+    "position": [
+      15,
+      0,
+      6.5
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "ceiling_tile",
+    "name": "ceiling_tile_15_m6p5",
+    "position": [
+      15,
+      0,
+      6.5
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "floor_tile",
+    "name": "floor_tile_15_6p5",
+    "position": [
+      15,
+      0,
+      -6.5
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "ceiling_tile",
+    "name": "ceiling_tile_15_6p5",
+    "position": [
+      15,
+      0,
+      -6.5
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "floor_tile",
+    "name": "floor_tile_15_19p5",
+    "position": [
+      15,
+      0,
+      -19.5
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "ceiling_tile",
+    "name": "ceiling_tile_15_19p5",
+    "position": [
+      15,
+      0,
+      -19.5
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "wall_panel",
+    "name": "wall_m15_26",
+    "position": [
+      -15,
+      0,
+      -26
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "wall_panel",
+    "name": "wall_m5_26",
+    "position": [
+      -5,
+      0,
+      -26
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "wall_panel",
+    "name": "wall_5_26",
+    "position": [
+      5,
+      0,
+      -26
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "wall_panel",
+    "name": "wall_15_26",
+    "position": [
+      15,
+      0,
+      -26
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "wall_panel",
+    "name": "wall_m15_m26",
+    "position": [
+      -15,
+      0,
+      26
+    ],
+    "rotation": 3.141592653589793
+  },
+  {
+    "module": "wall_panel",
+    "name": "wall_m5_m26",
+    "position": [
+      -5,
+      0,
+      26
+    ],
+    "rotation": 3.141592653589793
+  },
+  {
+    "module": "wall_panel",
+    "name": "wall_5_m26",
+    "position": [
+      5,
+      0,
+      26
+    ],
+    "rotation": 3.141592653589793
+  },
+  {
+    "module": "wall_panel",
+    "name": "wall_15_m26",
+    "position": [
+      15,
+      0,
+      26
+    ],
+    "rotation": 3.141592653589793
+  },
+  {
+    "module": "wall_panel",
+    "name": "wall_m20_m19p5",
+    "position": [
+      -20,
+      0,
+      19.5
+    ],
+    "rotation": -1.5707963267948966,
+    "scale": [
+      1.3,
+      1,
+      1
+    ]
+  },
+  {
+    "module": "wall_panel",
+    "name": "wall_m20_m6p5",
+    "position": [
+      -20,
+      0,
+      6.5
+    ],
+    "rotation": -1.5707963267948966,
+    "scale": [
+      1.3,
+      1,
+      1
+    ]
+  },
+  {
+    "module": "wall_panel",
+    "name": "wall_m20_6p5",
+    "position": [
+      -20,
+      0,
+      -6.5
+    ],
+    "rotation": -1.5707963267948966,
+    "scale": [
+      1.3,
+      1,
+      1
+    ]
+  },
+  {
+    "module": "wall_panel",
+    "name": "wall_m20_19p5",
+    "position": [
+      -20,
+      0,
+      -19.5
+    ],
+    "rotation": -1.5707963267948966,
+    "scale": [
+      1.3,
+      1,
+      1
+    ]
+  },
+  {
+    "module": "wall_panel",
+    "name": "wall_20_m19p5",
+    "position": [
+      20,
+      0,
+      19.5
+    ],
+    "rotation": 1.5707963267948966,
+    "scale": [
+      1.3,
+      1,
+      1
+    ]
+  },
+  {
+    "module": "wall_panel",
+    "name": "wall_20_m6p5",
+    "position": [
+      20,
+      0,
+      6.5
+    ],
+    "rotation": 1.5707963267948966,
+    "scale": [
+      1.3,
+      1,
+      1
+    ]
+  },
+  {
+    "module": "wall_panel",
+    "name": "wall_20_6p5",
+    "position": [
+      20,
+      0,
+      -6.5
+    ],
+    "rotation": 1.5707963267948966,
+    "scale": [
+      1.3,
+      1,
+      1
+    ]
+  },
+  {
+    "module": "wall_panel",
+    "name": "wall_20_19p5",
+    "position": [
+      20,
+      0,
+      -19.5
+    ],
+    "rotation": 1.5707963267948966,
+    "scale": [
+      1.3,
+      1,
+      1
+    ]
+  },
+  {
+    "module": "wall_clock",
+    "name": "WallClock",
+    "position": [
+      7,
+      6.8,
+      25.64
+    ],
+    "rotation": 3.141592653589793
+  },
+  {
+    "module": "entry_door",
+    "name": "EntryDoor",
+    "position": [
+      0,
+      0,
+      25.65
+    ],
+    "rotation": 3.141592653589793
+  },
+  {
+    "module": "air_conditioner",
+    "name": "AirConditioner",
+    "position": [
+      19.5,
+      8.9,
+      15
+    ],
+    "rotation": 1.5707963267948966
+  },
+  {
+    "module": "pendant_0",
+    "name": "pendant_0",
+    "position": [
+      0.0,
+      0.0,
+      19.0
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "pendant_1",
+    "name": "pendant_1",
+    "position": [
+      0.0,
+      0.0,
+      7.0
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "pendant_2",
+    "name": "pendant_2",
+    "position": [
+      0.0,
+      0.0,
+      -7.0
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "pendant_3",
+    "name": "pendant_3",
+    "position": [
+      0.0,
+      0.0,
+      -20.0
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "sofa_0",
+    "name": "sofa_0",
+    "position": [
+      -17.0,
+      0.0,
+      -0.0
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "tea_table_0",
+    "name": "tea_table_0",
+    "position": [
+      -11.0,
+      0.0,
+      -0.0
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "sofa_1",
+    "name": "sofa_1",
+    "position": [
+      9.0,
+      0.0,
+      -12.0
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "tea_table_1",
+    "name": "tea_table_1",
+    "position": [
+      13.6,
+      0.0,
+      -12.0
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "rug_0",
+    "name": "rug_0",
+    "position": [
+      -10.0,
+      0.0,
+      -0.0
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "rug_1",
+    "name": "rug_1",
+    "position": [
+      12.0,
+      0.0,
+      -12.0
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "tv_console",
+    "name": "tv_console",
+    "position": [
+      18.35,
+      0.0,
+      -12.0
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "paper_shelf",
+    "name": "paper_shelf",
+    "position": [
+      18.7,
+      0.0,
+      4.0
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "planter_0",
+    "name": "planter_0",
+    "position": [
+      -9.0,
+      0.0,
+      8.0
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "planter_1",
+    "name": "planter_1",
+    "position": [
+      -17.0,
+      0.0,
+      21.0
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "planter_2",
+    "name": "planter_2",
+    "position": [
+      17.0,
+      0.0,
+      21.0
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "window_0",
+    "name": "window_0",
+    "position": [
+      -19.65,
+      0.0,
+      13.0
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "window_1",
+    "name": "window_1",
+    "position": [
+      -19.65,
+      0.0,
+      -10.0
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "divider_0",
+    "name": "divider_0",
+    "position": [
+      -6.0,
+      0.0,
+      -9.0
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "divider_1",
+    "name": "divider_1",
+    "position": [
+      6.0,
+      0.0,
+      8.0
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "stool_0",
+    "name": "stool_0",
+    "position": [
+      -14.0,
+      0.0,
+      -3.8
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "stool_1",
+    "name": "stool_1",
+    "position": [
+      11.4,
+      0.0,
+      -15.4
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "writing_desk",
+    "name": "writing_desk",
+    "position": [
+      -16.7,
+      0.0,
+      13.0
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "stool_2",
+    "name": "stool_2",
+    "position": [
+      -14.3,
+      0.0,
+      15.4
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "side_cabinet",
+    "name": "side_cabinet",
+    "position": [
+      -18.0,
+      0.0,
+      16.1
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "carton_0",
+    "name": "carton_0",
+    "position": [
+      -17.0,
+      0.0,
+      18.2
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "carton_1",
+    "name": "carton_1",
+    "position": [
+      -18.1,
+      1.05,
+      18.4
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "storage_bench",
+    "name": "storage_bench",
+    "position": [
+      -5.5,
+      0.0,
+      2.0
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "stool_3",
+    "name": "stool_3",
+    "position": [
+      -5.5,
+      0.0,
+      6.1
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "carton_2",
+    "name": "carton_2",
+    "position": [
+      7.5,
+      0.0,
+      2.8
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "carton_3",
+    "name": "carton_3",
+    "position": [
+      9.5,
+      0.0,
+      2.8
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "linen_chest",
+    "name": "linen_chest",
+    "position": [
+      12.4,
+      0.0,
+      2.8
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "tea_table_2",
+    "name": "tea_table_2",
+    "position": [
+      -11.0,
+      0.0,
+      -16.0
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "stool_4",
+    "name": "stool_4",
+    "position": [
+      -14.2,
+      0.0,
+      -16.0
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "stool_5",
+    "name": "stool_5",
+    "position": [
+      -11.0,
+      0.0,
+      -12.9
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "stool_6",
+    "name": "stool_6",
+    "position": [
+      -11.0,
+      0.0,
+      -19.1
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "stool_7",
+    "name": "stool_7",
+    "position": [
+      13.3,
+      0.0,
+      -5.5
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "stereo_cabinet",
+    "name": "stereo_cabinet",
+    "position": [
+      14.4,
+      0.0,
+      -7.1
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "speaker_0",
+    "name": "speaker_0",
+    "position": [
+      16.0,
+      0.0,
+      -8.1
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "speaker_1",
+    "name": "speaker_1",
+    "position": [
+      16.35,
+      0.0,
+      -10.2
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "shoe_cabinet",
+    "name": "shoe_cabinet",
+    "position": [
+      -5.0,
+      0.0,
+      19.0
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "stool_8",
+    "name": "stool_8",
+    "position": [
+      -8.0,
+      0.0,
+      18.8
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "laundry_rack",
+    "name": "laundry_rack",
+    "position": [
+      4.5,
+      0.0,
+      1.0
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "laundry_basket",
+    "name": "laundry_basket",
+    "position": [
+      3.4,
+      0.0,
+      3.7
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "fridge_shell",
+    "name": "fridge_shell",
+    "position": [
+      18.0,
+      0.0,
+      17.0
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "west_display_0",
+    "name": "west_display_0",
+    "position": [
+      -17.0,
+      0.0,
+      -7.4
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "west_display_1",
+    "name": "west_display_1",
+    "position": [
+      -17.0,
+      0.0,
+      -9.5
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "west_display_2",
+    "name": "west_display_2",
+    "position": [
+      -17.0,
+      0.0,
+      -11.6
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "west_display_3",
+    "name": "west_display_3",
+    "position": [
+      -17.0,
+      0.0,
+      -13.7
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "west_wardrobe",
+    "name": "west_wardrobe",
+    "position": [
+      -17.4,
+      0.0,
+      -16.0
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "west_return_cabinet",
+    "name": "west_return_cabinet",
+    "position": [
+      -16.5,
+      0.0,
+      -19.1
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "tv_upper_cabinet",
+    "name": "tv_upper_cabinet",
+    "position": [
+      18.0,
+      0.0,
+      -14.8
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "east_wardrobe",
+    "name": "east_wardrobe",
+    "position": [
+      18.0,
+      0.0,
+      -17.0
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "east_return_cabinet",
+    "name": "east_return_cabinet",
+    "position": [
+      17.0,
+      0.0,
+      -19.8
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "rear_cabinet",
+    "name": "rear_display_m13",
+    "position": [
+      -13.0,
+      0.0,
+      -21.0
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "rear_cabinet",
+    "name": "rear_display_m9p7",
+    "position": [
+      -9.7,
+      0.0,
+      -21.0
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "rear_cabinet",
+    "name": "rear_display_m6p4",
+    "position": [
+      -6.4,
+      0.0,
+      -21.0
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "rear_cabinet",
+    "name": "rear_display_m3p1",
+    "position": [
+      -3.1,
+      0.0,
+      -21.0
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "rear_cabinet",
+    "name": "rear_display_3p1",
+    "position": [
+      3.1,
+      0.0,
+      -21.0
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "rear_cabinet",
+    "name": "rear_display_6p4",
+    "position": [
+      6.4,
+      0.0,
+      -21.0
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "rear_cabinet",
+    "name": "rear_display_9p7",
+    "position": [
+      9.7,
+      0.0,
+      -21.0
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "rear_cabinet",
+    "name": "rear_display_13",
+    "position": [
+      13.0,
+      0.0,
+      -21.0
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "wall_landing",
+    "name": "wall_landing",
+    "position": [
+      0.0,
+      0.0,
+      -21.0
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "roof_chest_0",
+    "name": "roof_chest_0",
+    "position": [
+      -18.5,
+      7.35,
+      -16.6
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "roof_chest_1",
+    "name": "roof_chest_1",
+    "position": [
+      19.0,
+      7.35,
+      -17.7
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "roof_chest_2",
+    "name": "roof_chest_2",
+    "position": [
+      -9.7,
+      7.1,
+      -21.5
+    ],
+    "rotation": 0
+  },
+  {
+    "module": "roof_chest_3",
+    "name": "roof_chest_3",
+    "position": [
+      9.7,
+      7.1,
+      -21.5
+    ],
+    "rotation": 0
+  }
+]

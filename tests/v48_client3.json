@@ -1,0 +1,148 @@
+{
+  "abilities": {
+    "-1": {
+      "alive": true,
+      "buff": 0.0,
+      "character": "naifrog",
+      "procs": 0,
+      "revives": 0
+    },
+    "-2": {
+      "alive": true,
+      "buff": 0.0,
+      "character": "maodie",
+      "procs": 0,
+      "revives": 0
+    },
+    "1": {
+      "alive": true,
+      "buff": 0.0,
+      "character": "maodie",
+      "procs": 0,
+      "revives": 0
+    },
+    "1989572021": {
+      "alive": true,
+      "buff": 0.0,
+      "character": "naifrog",
+      "procs": 0,
+      "revives": 0
+    },
+    "674546412": {
+      "alive": true,
+      "buff": 0.0,
+      "character": "maodie",
+      "procs": 0,
+      "revives": 0
+    },
+    "893116415": {
+      "alive": true,
+      "buff": 0.0,
+      "character": "naifrog",
+      "procs": 0,
+      "revives": 0
+    }
+  },
+  "action_messages": 0,
+  "arcade": {
+    "activations": 0,
+    "balls": {},
+    "contacts": 0,
+    "cycles": {},
+    "grabs": 0,
+    "held": {},
+    "notes": 0
+  },
+  "attractions": {
+    "cars": [],
+    "carts": [],
+    "consumed": {},
+    "drinks": {},
+    "launches": 0,
+    "rides": {},
+    "sips": 0
+  },
+  "death_effects": 0,
+  "footsteps": {
+    "-2": 0,
+    "-1": 0,
+    "1": 0,
+    "674546412": 0,
+    "893116415": 24,
+    "1989572021": 0
+  },
+  "furniture": {
+    "angle": 0,
+    "clip": 0,
+    "done": 0,
+    "fx": 0,
+    "open": false,
+    "tv": false
+  },
+  "history": [],
+  "infections": 0,
+  "input_messages": 0,
+  "laugh_casts": 0,
+  "local_peer": 893116415,
+  "paper_available": false,
+  "party": {
+    "destination": "(0.0, 0.0, 0.0)",
+    "destination_index": -1,
+    "dk_at": -1.0,
+    "dk_bolts": [],
+    "dk_c4": {},
+    "dk_end": false,
+    "dk_given": false,
+    "dk_hp": {
+      "-2": 50,
+      "-1": 50,
+      "1": 50,
+      "674546412": 50,
+      "893116415": 50,
+      "1989572021": 50
+    },
+    "dk_items": {},
+    "dk_kills": {},
+    "dk_rev": {},
+    "dk_round": 1,
+    "dk_tea": {},
+    "gate_height": 0.0,
+    "glass_broken": {},
+    "hats": {},
+    "held": {
+      "-2": 0.0,
+      "-1": 0.0,
+      "1": 0.0,
+      "674546412": 0.0,
+      "893116415": 0.0,
+      "1989572021": 0.0
+    },
+    "ice_broken": {},
+    "ice_cracks": {},
+    "ice_start": 34.8999999999995,
+    "packages": {},
+    "platforms": {},
+    "race_ranks": {},
+    "switched": false,
+    "teams": 2,
+    "totals": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "venue_open": false
+  },
+  "phase": "ended",
+  "players": 6,
+  "round": 8,
+  "scores": {
+    "-1": 37,
+    "-2": 38,
+    "1": 38,
+    "1989572021": 36,
+    "674546412": 36,
+    "893116415": 37
+  },
+  "snapshots": 790
+}

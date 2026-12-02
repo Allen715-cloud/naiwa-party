@@ -1,0 +1,42 @@
+# Godot cache and local overrides
+.godot/
+override.cfg
+*.import
+
+# assets and builds are not published (size and rights)
+assets/*
+!assets/materials/
+assets/materials/*
+!assets/materials/*.gdshader
+!assets/materials/*.gdshader.uid
+!assets/materials/look/
+!assets/materials/lookdev/
+!assets/shaders/
+art_source/
+captures/
+scenes/
+*.pck
+*.exe
+*.zip
+*.glb
+*.blend
+*.blend1
+*.wav
+*.mp3
+*.ogg
+*.ogv
+*.mp4
+*.avi
+
+# tool output
+tests/*.log
+tools/*.html
+tools/audio_deps/
+tools/audio_sources/
+__pycache__/
+
+# never commit these
+.env
+*.key
+.claude/
+.codex/
